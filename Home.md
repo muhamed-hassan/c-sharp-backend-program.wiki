@@ -19,7 +19,7 @@
 
 * [IIS application server](https://en.wikipedia.org/wiki/Internet_Information_Services)
 
-* After mastering the basics of C# programming language, you can explore the `ASP.NET development framework` further as below:
+* ASP.NET development framework:
   - [Entity framework](https://en.wikipedia.org/wiki/Entity_Framework)
   - [ASP.NET core](https://en.wikipedia.org/wiki/ASP.NET_Core)
   - [ASP.NET MVC](https://en.wikipedia.org/wiki/ASP.NET_MVC)
