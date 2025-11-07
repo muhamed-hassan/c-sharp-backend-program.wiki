@@ -1,4 +1,4 @@
-# References:
+# [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
 * [Web service](https://en.wikipedia.org/wiki/Web_service)
   - [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
