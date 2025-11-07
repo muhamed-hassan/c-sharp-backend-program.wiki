@@ -1,5 +1,10 @@
 # [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
+* [Relational Databases Foundation](https://github.com/muhamed-hassan/foundation_relational_dbms)
+  - Replace **MySQL Server** with [Microsoft SQL Server](https://en.wikipedia.org/wiki/Microsoft_SQL_Server) using this [**`link`**](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/SQL-Server-tool)
+  - [SQL Server data types](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/SQL-Server-data-types)
+  - Starting from **Senior** level, you can go for [ORM](https://en.wikipedia.org/wiki/Entity_Framework) stuff from your context
+
 * [Web service](https://en.wikipedia.org/wiki/Web_service)
   - [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
   - [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol)
