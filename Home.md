@@ -1,3 +1,9 @@
+# Prerequisites:
+
+* [C# programming language](https://github.com/muhamed-hassan/c-sharp-dev-foundation)
+
+***
+
 # [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
 * [Relational Databases Foundation](https://github.com/muhamed-hassan/foundation_relational_dbms)
