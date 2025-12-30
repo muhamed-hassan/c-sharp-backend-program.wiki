@@ -9,7 +9,7 @@
 * [Relational Databases Foundation](https://github.com/muhamed-hassan/foundation_relational_dbms)
   - Replace **MySQL Server** with [Microsoft SQL Server](https://en.wikipedia.org/wiki/Microsoft_SQL_Server) using this [**`link`**](https://github.com/muhamed-hassan/c-sharp-backend-program/wiki/SQL-Server-tool)
   - [SQL Server data types](https://github.com/muhamed-hassan/c-sharp-backend-program/wiki/SQL-Server-data-types)
-  - [Object relational mapping](https://en.wikipedia.org/wiki/Entity_Framework)
+  - [ORM](https://en.wikipedia.org/wiki/Object%E2%80%93relational_mapping) using [entity framework](https://en.wikipedia.org/wiki/Entity_Framework)
 
 * [Web service](https://en.wikipedia.org/wiki/Web_service)
   - [RMM](https://en.wikipedia.org/wiki/Richardson_Maturity_Model)
