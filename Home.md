@@ -27,6 +27,15 @@
   - [ASP.NET MVC](https://en.wikipedia.org/wiki/ASP.NET_MVC)
 
 ***
+
+# References:
+
+* [Entity Framework 4.1 Experts Cookbook](https://github.com/user-attachments/files/24392872/Entity.Framework.4.1.Experts.Cookbook.pdf)
+
+* [Expert ASP.NET Web API 2 for MVC Developers (The Expert's Voice in .NET)](https://github.com/user-attachments/files/24392879/Expert.ASP.NET.Web.API.2.for.MVC.Developers.The.Expert.s.Voice.in.NET.pdf)
+
+
+***
 ***
 
 **After preparation, check this** [`section`](https://github.com/muhamed-hassan/c-sharp-backend-program/wiki/Technical-interview-questions) **from technical** [`POV`](https://en.wikipedia.org/wiki/Point_of_view_(philosophy)).
