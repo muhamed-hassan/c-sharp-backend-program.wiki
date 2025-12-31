@@ -30,10 +30,11 @@
 
 # References:
 
-* [Entity Framework 4.1 Experts Cookbook](https://github.com/user-attachments/files/24392872/Entity.Framework.4.1.Experts.Cookbook.pdf)
+* [Building Web APIs with ASP.NET Core](https://drive.google.com/file/d/1q22I8ouH5i2zdi1krM0RbOhTepKh4hKY/view?usp=sharing)
 
 * [Expert ASP.NET Web API 2 for MVC Developers (The Expert's Voice in .NET)](https://github.com/user-attachments/files/24392879/Expert.ASP.NET.Web.API.2.for.MVC.Developers.The.Expert.s.Voice.in.NET.pdf)
 
+* [Entity Framework 4.1 Experts Cookbook](https://github.com/user-attachments/files/24392872/Entity.Framework.4.1.Experts.Cookbook.pdf)
 
 ***
 ***
