@@ -11,6 +11,8 @@
   - [SQL Server data types](https://github.com/muhamed-hassan/c-sharp-backend-program/wiki/SQL-Server-data-types)
   - [ORM](https://en.wikipedia.org/wiki/Object%E2%80%93relational_mapping) using [entity framework](https://en.wikipedia.org/wiki/Entity_Framework)
 
+* [What is XML?](https://en.wikipedia.org/wiki/XML)
+
 * [Web service](https://en.wikipedia.org/wiki/Web_service)
   - [RMM](https://en.wikipedia.org/wiki/Richardson_Maturity_Model)
   - [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
