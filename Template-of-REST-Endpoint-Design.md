@@ -10,7 +10,7 @@
     - ..
     - key_N => data type
   - [Body](https://en.wikipedia.org/wiki/HTTP#Body) as a [JSON](https://en.wikipedia.org/wiki/JSON) if any: `{fieldName_1: fieldDataType_1, .., fieldName_N: fieldDataType_N}`
-    - Validation requirement per field if any: as a list
+    - Validation requirements per field if any: as a list
   - [Headers](https://en.wikipedia.org/wiki/List_of_HTTP_header_fields): as a list
   - [Media type](https://en.wikipedia.org/wiki/Media_type)
 - **[Response:](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Response_syntax)**
