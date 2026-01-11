@@ -15,6 +15,8 @@
 
 * [What is a web service?](https://github.com/muhamed-hassan/safe_planet/wiki/What-is-a-web-service%3F)
 
+* [Template of REST Endpoint Design](https://github.com/muhamed-hassan/c-sharp-backend-program/wiki/Template-of-REST-Endpoint-Design)
+
 * [IIS application server](https://en.wikipedia.org/wiki/Internet_Information_Services)
 
 * ASP.NET development framework:
