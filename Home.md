@@ -13,13 +13,7 @@
 
 * [What is XML?](https://en.wikipedia.org/wiki/XML)
 
-* [Web service](https://en.wikipedia.org/wiki/Web_service)
-  - [RMM](https://en.wikipedia.org/wiki/Richardson_Maturity_Model)
-  - [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
-  - [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol)
-  - [MIME Types](https://en.wikipedia.org/wiki/Media_type)
-  - [JSON](https://en.wikipedia.org/wiki/JSON)
-  - [URL](https://en.wikipedia.org/wiki/URL)
+* [What is a web service?](https://github.com/muhamed-hassan/safe_planet/wiki/What-is-a-web-service%3F)
 
 * [IIS application server](https://en.wikipedia.org/wiki/Internet_Information_Services)
 
