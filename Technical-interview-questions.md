@@ -11,4 +11,5 @@
 ***
 ***
 
-![knight_by_gmorales103_dgq7kfe-pre](https://github.com/user-attachments/assets/a4557517-8c40-4548-bb8b-a350542a77e5)
+![Garibaldi-Canada-nature-landscape-mountains-rocks-forest-trees-lake_2560x1440](https://github.com/user-attachments/assets/8111ccbf-870f-4870-bcc2-abf197c75de3)
+
