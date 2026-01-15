@@ -2,7 +2,17 @@
 
 ***
 
-- **Controller:** `ControllerName`
+# Can be applied when designing: 
+
+* RESTful service providers
+  - Implemented as a set of RESTful endpoints
+
+* RESTful service consumers
+  - Implemented as a set of RESTful clients
+
+***
+
+- **Controller / Client:** `ControllerName / ClientName`
 - **[HttpMethod](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods)** Endpoint-URI
 - **[Request:](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_syntax)**
   - [Query string](https://en.wikipedia.org/wiki/Query_string) if any: `key_1=value_1& .. & key_N=value_N`
