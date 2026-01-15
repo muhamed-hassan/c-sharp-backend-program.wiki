@@ -15,7 +15,7 @@
 
 * [What is a web service?](https://github.com/muhamed-hassan/safe_planet/wiki/What-is-a-web-service%3F)
 
-* [Template of REST Endpoint Design](https://github.com/muhamed-hassan/c-sharp-backend-program/wiki/Template-of-REST-Endpoint-Design)
+* [Template of integration contract](https://github.com/muhamed-hassan/c-sharp-backend-program/wiki/Template-of-integration-contract)
 
 * [IIS application server](https://en.wikipedia.org/wiki/Internet_Information_Services)
 
