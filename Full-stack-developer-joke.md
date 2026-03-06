@@ -1,16 +1,6 @@
-How the fuck a developer can be both frontend and backend developer at the same time with the same amount of salary with the same fake mind that can not follow up on the career path as monkeys 🙈 🙉 🙊 globally.
-
-Full-stack developer word is coined to recycle fake money from it into the local economy per country.
-
-***
-
-# Check the below samples as a roadmap of failure:
-
 ![C Sharp (C#) Language Learning Path-roadmap](https://github.com/user-attachments/assets/ab531524-b212-4263-88ab-22a9a8c87473)
 
 ![Web Development with C#-roadmap](https://github.com/user-attachments/assets/07f5d0a9-5eaf-438b-8d4c-fdc65cc8d1db)
-
-![Full Stack NetCore Mastery-roadmap](https://github.com/user-attachments/assets/4b64df30-dd1d-4a79-a556-5467587647b9)
 
 ![sharepoint](https://github.com/muhamed-hassan/c-sharp-dev-foundation/assets/17825804/7830edba-94d8-45e1-b84e-1a1cb9300c20)
 
